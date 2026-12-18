@@ -10,6 +10,37 @@ Downloader code 5781040
 
 GitHub https://github.com/wuplayapp/wuplay-releases
 
+## v0.9.7-beta
+
+The headline for this release is the Ratings Map, which shows the IMDb rating of every episode of a show on one screen. Subtitles also get a big upgrade: styled subtitles keep their original look, and subtitles from addons are synced to the video automatically.
+
+### New Feature
+- Ratings Map: every episode's IMDb rating in one color-coded map, from Details
+- Styled subtitles: ASS / SSA subtitles keep their own look
+- Automatic sync for addon subtitles
+- A title can be in several lists at once
+
+### Added
+- Ratings Map: under Episodes on the new details screen
+- Player: ASS / SSA subtitles, inside MKV files or from addons, are shown with their own fonts, colors, positions and effects (new setting, on by default, Settings > Playback). On Android 9 and older, only subtitles that come with their own fonts are styled; the rest show as plain text
+- Player: subtitles from addons are lined up with the video when the file has a subtitle track of its own
+- Continue Watching and Upcoming Schedule can be moved, removed, or added to any screen in the web configurator
+
+### Changed
+- Add to List: opens a checklist of your lists; untick a list to remove the title from it (replaces Remove from List)
+- Player: subtitle timing moved from the player bar to Subtitles > Timing. Adjust timing opens a small strip over the playing video, where Left and Right move the subtitles earlier or later (addon subtitles only)
+- Player: Controls and Display settings (player > gear icon) and the subtitle style (Subtitles > Style) are now per device instead of synced across your devices
+- Marking as watched, clearing progress and removing a title from Continue Watching now show right away
+- Player: Skip Intro / Skip Recap hides itself after 10 seconds, and with auto-play off so does the Next Episode card
+- "Show upcoming schedule row" setting removed; remove the row in the web configurator instead
+
+### Fixed
+- Player: the next-episode countdown kept running while paused and could start the next episode
+- Player: with auto-play off, the end of an episode could go back to Home instead of Details
+- Player: resuming a title could switch its saved stream to another addon's copy of the same file
+- Player: holding Back could exit the player and open the side menu; a hold now counts as one press
+- Settings: changing two settings in quick succession could undo the first one
+
 ## v0.9.6-beta
 
 The headline for this release is profiles. Creating a profile is now a guided setup, and your profile and content filters can be changed right on the TV instead of in the web configurator. There are also 360 new avatars to pick from.
